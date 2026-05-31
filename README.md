@@ -14,6 +14,16 @@
 | 用户 Tab | 商城 Tab | 关于 Tab |
 | :---: | :---: | :---: |
 | 用户列表 / 详情 / 编辑 / 画廊 | 商品列表 → 商城结算（3 步流程） | 功能特性清单 |
+<img width="323" height="648" alt="image" src="https://github.com/user-attachments/assets/c5e3ba04-bbc1-4dd2-8926-d7d4b97287ea" />
+<img width="317" height="653" alt="image" src="https://github.com/user-attachments/assets/f9af6efa-2a7e-4ffc-ad05-6c39a7587b85" />
+<img width="319" height="649" alt="image" src="https://github.com/user-attachments/assets/df3af699-4662-4d88-a7c1-c66e7a8ccf84" />
+<img width="316" height="644" alt="image" src="https://github.com/user-attachments/assets/34f5a6f0-97fd-46ec-b575-176c07b2fbb2" />
+<img width="311" height="650" alt="image" src="https://github.com/user-attachments/assets/d712f449-397e-4a22-bc97-8809a0007be3" />
+<img width="315" height="642" alt="image" src="https://github.com/user-attachments/assets/acf2673d-f9f6-473f-ac71-80bd2c1caf9f" />
+<img width="306" height="642" alt="image" src="https://github.com/user-attachments/assets/803d811e-645e-45f4-8379-6c26b9236d97" />
+<img width="311" height="644" alt="image" src="https://github.com/user-attachments/assets/386fdeee-1673-415e-a5a1-3853bfecf69c" />
+<img width="315" height="642" alt="image" src="https://github.com/user-attachments/assets/c22f151b-f638-4432-a6b8-3686952fb66e" />
+<img width="317" height="639" alt="image" src="https://github.com/user-attachments/assets/1c91f6ba-c8a9-48bc-8ca9-f85d581386ef" />
 
 ---
 
