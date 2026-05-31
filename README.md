@@ -86,7 +86,7 @@ AppRoute.UserDetail(userId = 3)
 ## 📁 项目结构
 
 ```
-app/src/main/java/com/fawvw/compose_navigaton3_demo/
+app/src/main/java/com/copose/compose_navigaton3_demo/
 ├── MainActivity.kt              # 应用入口，Navigation 3 路由总控
 ├── MyApplication.kt             # Hilt 应用入口
 ├── di/

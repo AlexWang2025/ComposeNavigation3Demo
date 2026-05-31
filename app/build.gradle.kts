@@ -8,11 +8,12 @@ plugins {
 }
 
 android {
-    namespace = "com.fawvw.compose_navigaton3_demo"
+    namespace = "com.copose.compose_navigaton3_demo"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.fawvw.compose_navigaton3_demo"
+        //更新包名
+        applicationId = "com.copose.compose_navigaton3_demo"
         minSdk = 26
         targetSdk = 36
         versionCode = 1

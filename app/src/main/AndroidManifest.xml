@@ -29,11 +29,11 @@
 
                 测试命令（ADB）：
                   adb shell am start -d "nav3demo://home" \
-                      com.fawvw.compose_navigaton3_demo.debug
+                      com.copose.compose_navigaton3_demo.debug
                   adb shell am start -d "nav3demo://user/3" \
-                      com.fawvw.compose_navigaton3_demo.debug
+                      com.copose.compose_navigaton3_demo.debug
                   adb shell am start -d "nav3demo://edit/1/%E5%BC%A0%E4%B8%89" \
-                      com.fawvw.compose_navigaton3_demo.debug
+                      com.copose.compose_navigaton3_demo.debug
             -->
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
